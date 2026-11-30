@@ -8,5 +8,9 @@ cards.forEach(function(card, index){
     y: 60,
     duration: 0.8,
     delay: index * 0.15,
+    // スクロールトリガーの設定
+    scrollTrigger: {
+      
+    }
   });
 });
