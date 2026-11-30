@@ -30,7 +30,7 @@ tl.from('.box-pink', {
   y: -50,
   opacity: 0,
 },'-=0.3')
-.from('.box-pink', {
+.to('.box-pink', {
   rotation: 360,
   borderRadius: '50%',
 });
