@@ -10,7 +10,8 @@ cards.forEach(function(card, index){
     delay: index * 0.15,
     // スクロールトリガーの設定
     scrollTrigger: {
-      
+      trigger: card,
+      start: 'top 80%',
     }
   });
 });
