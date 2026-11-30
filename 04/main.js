@@ -21,3 +21,9 @@ const tl = gsap.timeline({
     ease: 'power2.out',
   }
 });
+
+tl.from('.box-pink', {
+  scale: 0,
+  opacity: 0,
+})
+.from()
