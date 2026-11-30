@@ -12,6 +12,7 @@ cards.forEach(function(card, index){
     scrollTrigger: {
       trigger: card,
       start: 'top 80%',
+      toggleActions: 'restart none none reverse',
     }
   });
 });
