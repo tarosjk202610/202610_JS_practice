@@ -3,5 +3,10 @@ gsap.registerPlugin(ScrollTrigger);
 const cards = document.querySelectorAll('.reveal-card');
 
 cards.forEach(function(card, index){
-  gsap.from(card, {});
+  gsap.from(card, {
+    opacity: 0,
+    y: 60,
+    duration: 0.8,
+    delay: index * 0.15,
+  });
 });
