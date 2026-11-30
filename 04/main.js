@@ -26,4 +26,7 @@ tl.from('.box-pink', {
   scale: 0,
   opacity: 0,
 })
-.from()
+.from('.box-green', {
+  y: -50,
+  opacity: 0,
+},'-=0.3')
