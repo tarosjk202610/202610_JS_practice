@@ -22,10 +22,10 @@ gsap.from('.reveal-card', {
   y: 60,
   duration: 0.8,
   // delay: index * 0.15,
-  stagger: -0.15,
+  stagger: 0.15,
   // スクロールトリガーの設定
   scrollTrigger: {
-    trigger: '.reveal-card',
+    trigger: '.card-container',
     start: 'top 80%',
     toggleActions: 'restart none none reverse',
   }
