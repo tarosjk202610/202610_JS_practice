@@ -14,4 +14,10 @@ gsap.from('.box-blue', {
 });
 
 // タイムラインを利用するときはタイムラインオブジェクトを作成する
-const tl = gsap.timeline();
+const tl = gsap.timeline({
+  // 共通設定
+  default: {
+    duration: 0.8,
+    ease: 'power2.out',
+  }
+});
