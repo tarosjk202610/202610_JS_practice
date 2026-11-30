@@ -12,3 +12,4 @@ gsap.from('.box-blue', {
   duration: 1.5,
   delay: 0.5,
 });
+
