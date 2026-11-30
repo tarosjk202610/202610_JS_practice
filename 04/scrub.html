@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GSAP ScrollTrigger scrub 体感サンプル</title>
+  <!-- GSAP -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
+
+  <script src="scrub.js" defer></script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: sans-serif;
+      background-color: #f8fafc;
+      color: #334155;
+    }
+
+    /* 1. 画面最上部に固定するバーの背景枠 */
+    .progress-container {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 8px;
+      background-color: #e2e8f0;
+      z-index: 9999;
+    }
+
+    /* 2. 実際に伸びるゲージ本体（初期値: width 0%） */
+    .progress-bar {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(90deg, #4f46e5, #06b6d4);
+      border-radius: 0 4px 4px 0;
+    }
+
+    /* 上下のスクロール用余白エリア */
+    .spacer {
+      height: 80vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 1.2rem;
+      background-color: #ffffff;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    /* 3. スクロール判定の対象（長さを確保） */
+    .content-section {
+      min-height: 2000px;
+      padding: 80px 20px;
+      background-color: #f1f5f9;
+      text-align: center;
+    }
+
+    .sticky-title {
+      position: sticky;
+      top: 40px;
+      font-size: 1.5rem;
+      color: #1e293b;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- 最上部固定プログレスバー -->
+  <div class="progress-container">
+    <div class="progress-bar"></div>
+  </div>
+
+  <!-- スクロール開始前のダミーエリア -->
+  <div class="spacer">
+    <p>👇 下へスクロールして緑色の「start」ラインを通過してください</p>
+  </div>
+
+  <!-- スクロール監視のメインセクション -->
+  <section class="content-section">
+    <div class="sticky-title">
+      <h2>📜 スクロールに合わせて最上部のバーが伸びます</h2>
+      <p style="margin-top: 10px; font-size: 1rem; color: #64748b;">
+        スクロールを止めるとバーも止まり、逆スクロールするとバーも縮みます！
+      </p>
+    </div>
+  </section>
+
+  <!-- スクロール後のダミーエリア -->
+  <div class="spacer">
+    <p>🎉 赤色の「end」ラインを通過（100%完了）しました！</p>
+  </div>
+
+</body>
+
+</html>
