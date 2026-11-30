@@ -13,3 +13,5 @@ gsap.from('.box-blue', {
   delay: 0.5,
 });
 
+// タイムラインを利用するときはタイムラインオブジェクトを作成する
+const tl = gsap.timeline();
