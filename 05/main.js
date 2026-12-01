@@ -39,7 +39,7 @@ btnNext.addEventListener('click', function(){
 });
 
 
-new Swiper('.mySwiper3', {
+const swiper3 = new Swiper('.mySwiper3', {
   loop: true,
   effect: 'fade',
   fadeEffect: {
@@ -55,7 +55,8 @@ new Swiper('.mySwiper3', {
     },
     slideChangeTransitionStart: function(){
       console.log('スライドが切り替わるよ！');
-      
+
+      // 現在表示中のスライドを取得
     },
   },
 });
