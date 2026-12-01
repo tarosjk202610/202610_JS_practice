@@ -45,4 +45,8 @@ new Swiper('.mySwiper3', {
   fadeEffect: {
     crossFade: true,
   },
+  navigation: {
+    nextEl: '.swiper-button-next',
+    prevEl: '.swiper-button-prev',
+  },
 });
