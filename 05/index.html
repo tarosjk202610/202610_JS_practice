@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>05: Swiperスライダーの基礎と応用</title>
+  
+  <!-- ① SwiperのCSS（CDN） -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+  
+  <!-- ② GSAP (後でハイブリッド連動で使用) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+
+  <!-- ③ SwiperのJS（CDN） -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  
+  <script src="main.js" defer></script>
+  
+  <style>
+    body { font-family: sans-serif; padding: 20px; background: #f5f5f5; }
+    .demo-section { margin-bottom: 50px; background: #fff; padding: 20px; border-radius: 12px; }
+    
+    /* Swiper自体のサイズ調整 */
+    .swiper { width: 100%; height: 200px; border-radius: 8px; }
+    .swiper-slide {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      font-weight: bold;
+      color: #fff;
+    }
+    
+    /* 各スライドの背景色 */
+    .bg-1 { background: #00d2ff; }
+    .bg-2 { background: #3a7bd5; }
+    .bg-3 { background: #111111; }
+    .bg-4 { background: #8a9ea7; }
+  </style>
+</head>
+<body>
+  <h1>Swiper基本〜応用ハンズオン</h1>
+
+  <!-- サンプル1：ループ＆ナビゲーション付きスライダー -->
+  <section class="demo-section">
+    <h2>サンプル1：標準的なメインバナースライダー</h2>
+    <div class="swiper mySwiper1">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide bg-1">Banner 1</div>
+        <div class="swiper-slide bg-2">Banner 2</div>
+        <div class="swiper-slide bg-3">Banner 3</div>
+      </div>
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div>
+  </section>
+
+  <!-- サンプル2：複数枚表示＆レスポンシブ切り替え -->
+  <section class="demo-section">
+    <h2>サンプル2：製品カードカルーセル（レスポンシブ）</h2>
+    <div class="swiper mySwiper2">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide bg-1">Product A</div>
+        <div class="swiper-slide bg-2">Product B</div>
+        <div class="swiper-slide bg-3">Product C</div>
+        <div class="swiper-slide bg-4">Product D</div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </section>
+</body>
+</html>
