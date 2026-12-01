@@ -16,7 +16,7 @@ new Swiper('.mySwiper1', {
 });
 
 // スライドショー２
-new Swiper('.mySwiper2', {
+const swiper2 = new Swiper('.mySwiper2', {
   spaceBetween: 20, // スライド同士の間隔
   pagination: {
     el: '.swiper-pagination',
