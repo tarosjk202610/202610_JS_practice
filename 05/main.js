@@ -55,6 +55,7 @@ new Swiper('.mySwiper3', {
     },
     slideChangeTransitionStart: function(){
       console.log('スライドが切り替わるよ！');
+      
     },
   },
 });
