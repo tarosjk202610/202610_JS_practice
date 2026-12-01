@@ -10,7 +10,7 @@ new Swiper('.mySwiper1', {
     clickable: true,
   },
   navigation: {
-    nextEl: '',
-    prevEl: '',
+    nextEl: '.swiper-button-next',
+    prevEl: '.swiper-button-prev',
   }
 });
