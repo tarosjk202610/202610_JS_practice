@@ -28,5 +28,5 @@ gsap.from('.reveal-card', {
     trigger: '.card-container',
     start: 'top 80%',
     toggleActions: 'restart none none reverse',
-  }
+  } 
 });
