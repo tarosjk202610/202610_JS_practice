@@ -39,4 +39,7 @@ btnNext.addEventListener('click', function(){
 });
 
 
-new Swiper('.mySwiper3', {});
+new Swiper('.mySwiper3', {
+  loop: true,
+  fadeEffect: true,
+});
