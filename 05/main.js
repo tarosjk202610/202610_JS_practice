@@ -63,7 +63,8 @@ const swiper3 = new Swiper('.mySwiper3', {
 
       const activeSlide = slides[this.activeIndex];
 
-      activeSlide.querySelector('.slide-title');
+      // document...
+      const title = activeSlide.querySelector('.slide-title');
     },
   },
 });
