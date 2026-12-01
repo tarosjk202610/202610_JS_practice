@@ -33,3 +33,7 @@ const swiper2 = new Swiper('.mySwiper2', {
 });
 
 const btnNext = document.querySelector('#btn-next');
+
+btnNext.addEventListener('click', function(){
+  
+});
