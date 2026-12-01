@@ -17,5 +17,5 @@ new Swiper('.mySwiper1', {
 
 // スライドショー２
 new Swiper('.mySwiper2', {
-  
+  spaceBetween: 20,
 });
