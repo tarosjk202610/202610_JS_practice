@@ -22,5 +22,12 @@ new Swiper('.mySwiper2', {
     el: '.swiper-pagination',
     clickable: true,
   },
-  breakpoints: {},
+  breakpoints: {
+    320: {
+      slidesPerView: 1.2,
+    },
+    768: {
+      slidesPerView: 3,
+    },
+  },
 });
