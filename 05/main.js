@@ -61,7 +61,7 @@ const swiper3 = new Swiper('.mySwiper3', {
       console.log(this); // インスタンス
       console.log(this.activeIndex);
 
-      const activeSlide = slides[this.activeIndex];
+      const activeSlide = this.slides[this.activeIndex];
 
       // document.querySelector()
       const title = activeSlide.querySelector('.slide-title');
