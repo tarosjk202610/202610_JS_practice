@@ -53,5 +53,8 @@ new Swiper('.mySwiper3', {
     init: function(){
       console.log('init event');
     },
+    slideChangeTransitionStart: function(){
+      console.log('スライドが切り替わるよ！');
+    },
   },
 });
