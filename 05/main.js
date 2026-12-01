@@ -41,5 +41,7 @@ btnNext.addEventListener('click', function(){
 
 new Swiper('.mySwiper3', {
   loop: true,
-  fadeEffect: true,
+  fadeEffect: {
+    crossFade: true,
+  },
 });
