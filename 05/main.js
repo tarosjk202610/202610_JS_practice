@@ -9,4 +9,8 @@ new Swiper('.mySwiper1', {
     el: '.swiper-pagination',
     clickable: true,
   },
+  navigation: {
+    nextEl: '',
+    prevEl: '',
+  }
 });
