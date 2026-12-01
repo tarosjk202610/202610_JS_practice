@@ -57,6 +57,7 @@ const swiper3 = new Swiper('.mySwiper3', {
       console.log('スライドが切り替わるよ！');
 
       // 現在表示中のスライドを取得
+      console.log(swiper3);
     },
   },
 });
