@@ -60,6 +60,8 @@ const swiper3 = new Swiper('.mySwiper3', {
       console.log(swiper3);
       console.log(this); // インスタンス
       console.log(this.activeIndex);
+
+      const activeSlide = this.activeIndex;
     },
   },
 });
