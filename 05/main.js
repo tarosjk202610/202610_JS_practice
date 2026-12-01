@@ -70,7 +70,12 @@ const swiper3 = new Swiper('.mySwiper3', {
 
       const tl = gsap.timeline();
 
-      tl.from(title, {}).from(desc, {});
+      tl.from(title, {
+        opacity: 0,
+        y: 30,
+        duration: 0.8,
+        ease: 'power2.out',
+      }).from(desc, {});
     },
   },
 });
