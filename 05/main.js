@@ -14,3 +14,8 @@ new Swiper('.mySwiper1', {
     prevEl: '.swiper-button-prev',
   },
 });
+
+// スライドショー２
+new Swiper('.mySwiper2', {
+  
+});
