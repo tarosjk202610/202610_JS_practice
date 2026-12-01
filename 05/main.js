@@ -37,3 +37,6 @@ const btnNext = document.querySelector('#btn-next');
 btnNext.addEventListener('click', function(){
   swiper2.slideNext();
 });
+
+
+new Swiper('.mySwiper3', {});
