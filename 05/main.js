@@ -34,7 +34,7 @@ const swiper2 = new Swiper('.mySwiper2', {
 
 const btnNext = document.querySelector('#btn-next');
 
-btnNext.addEventListener('click', function(){
+btnNext.addEventListener('click', function () {
   swiper2.slideNext();
 });
 
@@ -50,10 +50,10 @@ const swiper3 = new Swiper('.mySwiper3', {
     prevEl: '.swiper-button-prev',
   },
   on: {
-    init: function(){
+    init: function () {
       console.log('init event');
     },
-    slideChangeTransitionStart: function(){
+    slideChangeTransitionStart: function () {
       console.log('スライドが切り替わるよ！');
 
       // 現在表示中のスライドを取得
@@ -75,7 +75,13 @@ const swiper3 = new Swiper('.mySwiper3', {
         y: 30,
         duration: 0.8,
         ease: 'power2.out',
-      }).from(desc, {});
+      })
+        .from(desc, {
+          opacity: 0,
+          y: 30,
+          duration: 0.8,
+          ease: 'power2.out',
+        }, '-=0.2');
     },
   },
 });
