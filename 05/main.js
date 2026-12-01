@@ -58,7 +58,7 @@ const swiper3 = new Swiper('.mySwiper3', {
 
       // 現在表示中のスライドを取得
       console.log(swiper3);
-      console.log(this);
+      console.log(this); // インスタンス
     },
   },
 });
