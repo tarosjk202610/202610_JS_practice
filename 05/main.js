@@ -1,4 +1,8 @@
 new Swiper('.mySwiper1', {
   loop: true,
-  
+  speed: 600,
+  autoplay: {
+    delay: 3000,
+    disableOnInteraction: false,
+  },
 });
