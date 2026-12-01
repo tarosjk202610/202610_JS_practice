@@ -49,4 +49,9 @@ new Swiper('.mySwiper3', {
     nextEl: '.swiper-button-next',
     prevEl: '.swiper-button-prev',
   },
+  on: {
+    init: function(){
+      console.log('init event');
+    },
+  },
 });
