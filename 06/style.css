@@ -161,6 +161,7 @@ body {
   left: 0;
   z-index: var(--z-header);
   background-color: var(--color-bg-header);
+  backdrop-filter: blur(10px);
 }
 
 /* ==========================================================================
