@@ -160,6 +160,7 @@ body {
   top: 0;
   left: 0;
   z-index: var(--z-header);
+  background-color: var(--color-bg-header);
 }
 
 /* ==========================================================================
