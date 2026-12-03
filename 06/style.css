@@ -1,0 +1,150 @@
+/* ==========================================================================
+   Foundation（デザイン・トークン / リセット・ベーススタイル）
+   ========================================================================== */
+:root {
+  /* ------------------------------------------------------------------------
+     1. Primitive Tokens（色の生データ・パレット）
+     ------------------------------------------------------------------------ */
+  --palette-black: #000000;
+  --palette-navy-950: #0b0c10;
+  --palette-navy-800: #1f2833;
+  --palette-gray-300: #c5c6c7;
+  --palette-white: #ffffff;
+  --palette-cyan-400: #66fcf1;
+  --palette-teal-500: #45a29e;
+
+  /* ------------------------------------------------------------------------
+     2. Semantic Tokens（役割・用途ごとの色定義 / color-mix活用）
+     ------------------------------------------------------------------------ */
+  /* 背景 */
+  --color-bg-base: var(--palette-navy-950);
+  --color-bg-header: color-mix(in srgb, var(--palette-navy-950) 85%, transparent);
+  --color-bg-card: color-mix(in srgb, var(--palette-navy-800) 70%, transparent);
+  --color-bg-panel: color-mix(in srgb, var(--palette-navy-800) 80%, transparent);
+  --color-bg-preview: var(--palette-black);
+
+  /* テキスト */
+  --color-text-main: var(--palette-white);
+  --color-text-sub: var(--palette-gray-300);
+  --color-text-on-accent: var(--palette-navy-950);
+
+  /* アクセント(Text, Backgroundなどまとめて) */
+  --color-accent: var(--palette-cyan-400);
+  --color-accent-hover: var(--palette-teal-500);
+  --color-accent-gradient: linear-gradient(135deg, var(--palette-teal-500), var(--palette-cyan-400));
+
+  /* 枠線とグロー */
+  --color-border-footer: var(--palette-navy-800);
+  --color-border-subtle: color-mix(in srgb, var(--palette-white) 8%, transparent);
+  --color-border-accent: color-mix(in srgb, var(--palette-cyan-400) 20%, transparent);
+  --color-glow-sm: color-mix(in srgb, var(--palette-cyan-400) 30%, transparent);
+  --color-glow-md: color-mix(in srgb, var(--palette-cyan-400) 40%, transparent);
+  --color-glow-lg: color-mix(in srgb, var(--palette-cyan-400) 50%, transparent);
+
+  /* シャドウ */
+  --shadow-glow-sm: 0 0 15px var(--color-glow-sm);
+  --shadow-glow-md: 0 0 20px var(--color-glow-md);
+  --shadow-glow-lg: 0 0 30px var(--color-glow-lg);
+  --shadow-text-dark: 0 2px 10px color-mix(in srgb, var(--palette-black) 90%, transparent);
+  --shadow-text-hero: 0 4px 20px color-mix(in srgb, var(--palette-black) 80%, transparent);
+  --shadow-text-accent: 0 0 10px var(--color-glow-sm);
+
+  /* ------------------------------------------------------------------------
+     3. Common Tokens（タイポグラフィ / レイアウト / 角丸 / 重なり / 動き）
+     * プリミティブでもセマンティックでもない汎用トークン
+     ------------------------------------------------------------------------ */
+  --font-family-base: 'Helvetica Neue', Arial, 'Noto Sans JP', 'Hiragino Sans', Meiryo, sans-serif;
+
+  /* 14px */
+  --font-size-sm: 0.875rem;
+  /* 16px */
+  --font-size-base: 1rem;
+  /* 18px */
+  --font-size-md: 1.125rem;
+  /* 20px */
+  --font-size-lg: 1.25rem;
+  /* 24px */
+  --font-size-xl: 1.5rem;
+  /* 28px */
+  --font-size-2xl: 1.75rem;
+  /* 32px */
+  --font-size-3xl: 2rem;
+  /* 40px */
+  --font-size-4xl: 2.5rem;
+  /* 48px */
+  --font-size-5xl: 3rem;
+  /* 56px */
+  --font-size-6xl: 3.5rem;
+
+  --letter-spacing-sm: 0.04em;
+  --letter-spacing-md: 0.08em;
+  --letter-spacing-lg: 0.12em;
+  --letter-spacing-xl: 0.16em;
+
+  --width-container: 1050px;
+  --width-hero-content: 800px;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-pill: 30px;
+
+  --z-base: 1;
+  --z-content: 2;
+  --z-header: 100;
+
+  --transition-base: 0.2s ease;
+  /* ------------------------------------------------------------------------
+     4. Spacing Tokens（4pxグリッドベース / 変数名×4＝px値）
+     * 今回はスペースのセマンティックは作成しておりません
+     ------------------------------------------------------------------------ */
+  --spacing-0: 0px;
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-7: 28px;
+  --spacing-8: 32px;
+  --spacing-9: 36px;
+  --spacing-10: 40px;
+  --spacing-11: 44px;
+  --spacing-12: 48px;
+  --spacing-13: 52px;
+  --spacing-14: 56px;
+  --spacing-15: 60px;
+  --spacing-16: 64px;
+  --spacing-17: 68px;
+  --spacing-18: 72px;
+  --spacing-19: 76px;
+  --spacing-20: 80px;
+  --spacing-21: 84px;
+  --spacing-22: 88px;
+  --spacing-23: 92px;
+  --spacing-24: 96px;
+}
+
+/* ==========================================================================
+   Layout（レイアウト: l-）
+   ========================================================================== */
+
+
+/* ==========================================================================
+   Component（コンポーネント: c-）
+   ========================================================================== */
+
+
+/* ==========================================================================
+   Project（プロジェクト: p-）
+   ========================================================================== */
+
+
+/* ==========================================================================
+   Utility (ユーティリティ: u-)
+   ========================================================================== */
+
+
+/* ==========================================================================
+   External Library Override（外部ライブラリ上書き）
+   ========================================================================== */
