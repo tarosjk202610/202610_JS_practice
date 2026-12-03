@@ -177,6 +177,8 @@ body {
   padding: var(--spacing-10);
   background-color: var(--color-bg-base);
   border-top: 1px solid var(--color-border-footer);
+  color: var(--color-text-sub);
+  font-size: var(--font-size-sm);
 }
 
 /* ==========================================================================
