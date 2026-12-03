@@ -184,6 +184,7 @@ body {
 .l-section {
   padding: var(--spacing-22) var(--spacing-5);
   max-width: var(--width-container);
+  margin: 0 auto;
 }
 
 /* ==========================================================================
