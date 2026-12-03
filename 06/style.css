@@ -167,6 +167,9 @@ body {
 
 .l-header__logo {
   font-weight: bold;
+  font-size: var(--font-size-xl);
+  letter-spacing: var(--letter-spacing-lg);
+  color: var(--color-text-main);
 }
 
 /* ==========================================================================
