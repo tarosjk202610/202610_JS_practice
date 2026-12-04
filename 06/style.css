@@ -353,6 +353,13 @@ body {
   justify-content: center;
 }
 
+.p-simulator__img-frame {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
 .p-simulator__controls {
   flex: 1;
 }
