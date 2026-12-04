@@ -304,7 +304,11 @@ body {
 }
 
 .p-features__card {
-  
+  flex-grow: 1;
+  /* flex: 1; = flex-grow: 1; 他は初期値が使用される */
+  /* flex-shrink: 1; */
+  /* flex-basis: auto; */
+  /* flex: 1 1 auto; */
 }
 
 /* ==========================================================================
