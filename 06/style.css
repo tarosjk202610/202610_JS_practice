@@ -358,6 +358,8 @@ body {
   height: 280px;
   border-radius: 50%;
   overflow: hidden;
+  background-color: var(--color-bg-preview);
+  border: 3px solid var(--color-accent);
 }
 
 .p-simulator__controls {
