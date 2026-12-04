@@ -229,7 +229,11 @@ body {
 }
 
 /* 見出し */
-.c-section-title {}
+.c-section-title {
+  color: var(--color-accent);
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--spacing-3);
+}
 
 /* ==========================================================================
    Project（プロジェクト: p-）
