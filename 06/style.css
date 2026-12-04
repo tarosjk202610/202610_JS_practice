@@ -236,7 +236,7 @@ body {
   object-fit: cover;
   /* object-position: center center; */
   z-index: var(--z-base);
-  filter: brightness(0.2);
+  filter: brightness(0.55);
 }
 
 .p-hero__content {
