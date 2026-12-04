@@ -193,6 +193,11 @@ body {
   .l-header {
     padding: var(--spacing-3) var(--spacing-5);
   }
+
+  .l-header__logo {
+    font-size: var(--font-size-md);
+    letter-spacing: var(--letter-spacing-md);
+  }
 }
 
 /* ==========================================================================
