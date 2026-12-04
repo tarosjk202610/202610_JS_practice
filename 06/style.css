@@ -245,7 +245,9 @@ body {
 }
 
 .p-hero__title {
-  
+  font-size: var(--font-size-6xl);
+  margin-bottom: var(--spacing-1);
+  letter-spacing: var(--letter-spacing-xl);
 }
 
 /* ==========================================================================
