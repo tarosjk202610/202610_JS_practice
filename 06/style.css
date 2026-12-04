@@ -204,6 +204,7 @@ body {
 .c-btn.c-btn--nav {
   background-color: var(--color-accent);
   color: var(--color-text-on-accent);
+  padding: var(--spacing-2) var(--spacing-5);
 }
 
 /* ==========================================================================
