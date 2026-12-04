@@ -464,6 +464,12 @@ body {
   text-shadow: var(--shadow-text-dark);
 }
 
+.p-gallery__desc {
+  font-size: var(--font-size-md);
+  color: var(--color-text-main);
+  text-shadow: var(--shadow-text-dark);
+}
+
 /* ==========================================================================
    Utility (ユーティリティ: u-)
    ========================================================================== */
