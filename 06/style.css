@@ -306,6 +306,11 @@ body {
     padding: var(--spacing-2) var(--spacing-3);
     font-size: var(--font-size-sm);
   }
+
+  .c-btn.c-btn--primary {
+    padding: var(--spacing-3) var(--spacing-7);
+    font-size: var(--font-size-sm);
+  }
 }
 
 
