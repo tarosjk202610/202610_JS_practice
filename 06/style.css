@@ -201,6 +201,10 @@ body {
   transition: all var(--transition-base);
 }
 
+.c-btn.c-btn--nav {
+  background-color: var(--color-accent);
+  color: var(--color-text-on-accent);
+}
 
 /* ==========================================================================
    Project（プロジェクト: p-）
