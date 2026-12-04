@@ -507,6 +507,11 @@ body {
     font-size: clamp(var(--font-size-2xl), 6vw, var(--font-size-5xl));
     line-height: 1.4;
   }
+
+  .p-hero__sub {
+    font-size: var(--font-size-sm);
+    margin-bottom: var(--spacing-6);
+  }
 }
 
 /* ==========================================================================
