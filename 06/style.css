@@ -248,6 +248,7 @@ body {
   font-size: var(--font-size-6xl);
   margin-bottom: var(--spacing-1);
   letter-spacing: var(--letter-spacing-xl);
+  font-feature-settings: 'palt' 1;
 }
 
 /* ==========================================================================
