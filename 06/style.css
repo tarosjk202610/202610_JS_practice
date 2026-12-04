@@ -241,6 +241,11 @@ body {
   color: var(--color-accent);
 }
 
+.c-color-btn.is-active,
+.c-color-btn:hover {
+  
+}
+
 
 /* 見出し */
 .c-section-title {
