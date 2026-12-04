@@ -300,6 +300,12 @@ body {
     font-size: var(--font-size-xl);
     letter-spacing: var(--letter-spacing-md);
   }
+
+  /* ボタン */
+  .c-btn.c-btn--nav {
+    padding: var(--spacing-2) var(--spacing-3);
+    font-size: var(--font-size-sm);
+  }
 }
 
 
