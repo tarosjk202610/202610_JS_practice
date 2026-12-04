@@ -220,6 +220,7 @@ body {
   background-color: var(--color-accent-gradient);
   color: var(--color-text-on-accent);
   padding: var(--spacing-3) var(--spacing-9);
+  border-radius: var(--radius-pill);
 }
 
 /* ==========================================================================
