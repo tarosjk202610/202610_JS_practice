@@ -237,6 +237,12 @@ body {
   text-shadow: var(--shadow-text-accent);
 }
 
+/* カード */
+.c-card {
+  background-color: var(--color-bg-card);
+  padding: var(--spacing-9) var(--spacing-6);
+}
+
 /* ==========================================================================
    Project（プロジェクト: p-）
    ========================================================================== */
