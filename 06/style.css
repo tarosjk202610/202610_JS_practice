@@ -243,7 +243,9 @@ body {
 
 .c-color-btn.is-active,
 .c-color-btn:hover {
-  
+  background: var(--color-accent);
+  color: var(--color-text-on-accent);
+  box-shadow: var(--shadow-glow-sm);
 }
 
 
