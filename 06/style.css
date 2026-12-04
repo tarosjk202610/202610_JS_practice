@@ -218,6 +218,8 @@ body {
 
 .c-btn.c-btn--primary {
   background-color: var(--color-accent-gradient);
+  color: var(--color-text-on-accent);
+  padding: var(--spacing-3) var(--spacing-9);
 }
 
 /* ==========================================================================
