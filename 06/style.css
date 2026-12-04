@@ -338,6 +338,8 @@ body {
   display: flex;
   gap: var(--spacing-10);
   align-items: center;
+  flex-wrap: wrap;
+  background-color: var(--color-bg-panel);
 }
 
 /* ==========================================================================
