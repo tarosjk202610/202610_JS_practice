@@ -377,6 +377,12 @@ body {
   min-width: 280px;
 }
 
+.p-simulator__name {
+  font-size: var(--font-size-2xl);
+  margin-bottom: var(--spacing-2);
+  color: var(--color-text-main);
+}
+
 /* ==========================================================================
    Utility (ユーティリティ: u-)
    ========================================================================== */
