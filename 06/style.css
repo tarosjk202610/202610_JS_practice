@@ -223,6 +223,8 @@ body {
   display: flex;/* テキストのボックス(.p-hero__content)を水平垂直中央にするよう */
   justify-content: center;
   align-items: center;
+  text-align: center;
+  position: relative;
 }
 
 /* ==========================================================================
