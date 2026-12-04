@@ -383,6 +383,13 @@ body {
   color: var(--color-text-main);
 }
 
+.p-simulator__price {
+  font-size: var(--font-size-lg);
+  color: var(--color-accent);
+  font-weight: bold;
+  margin-bottom: var(--spacing-6);
+}
+
 /* ==========================================================================
    Utility (ユーティリティ: u-)
    ========================================================================== */
