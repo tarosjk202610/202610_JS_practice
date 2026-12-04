@@ -208,6 +208,12 @@ body {
   border-radius: var(--radius-pill);
 }
 
+.c-btn.c-btn--nav:hover {
+  transform: scale(1.05);
+  background-color: var(--color-accent-hover);
+  color: var(--color-text-main);
+}
+
 /* ==========================================================================
    Project（プロジェクト: p-）
    ========================================================================== */
