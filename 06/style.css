@@ -251,6 +251,12 @@ body {
   margin-bottom: var(--spacing-1);
 }
 
+.c-card__title {
+  color: var(--color-accent);
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--spacing-3);
+}
+
 /* ==========================================================================
    Project（プロジェクト: p-）
    ========================================================================== */
