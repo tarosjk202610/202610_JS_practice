@@ -231,8 +231,10 @@ body {
 /* 見出し */
 .c-section-title {
   color: var(--color-accent);
-  font-size: var(--font-size-lg);
-  margin-bottom: var(--spacing-3);
+  font-size: var(--font-size-3xl);
+  text-align: center;
+  letter-spacing: var(--letter-spacing-lg);
+  text-shadow: var(--shadow-text-accent);
 }
 
 /* ==========================================================================
