@@ -305,6 +305,7 @@ body {
 
 .p-features__card {
   flex-grow: 1;
+  min-width: 270px;
   /* flex: 1; = flex-grow: 1; 他は初期値が使用される */
   /* flex-shrink: 1; */
   /* flex-basis: auto; */
