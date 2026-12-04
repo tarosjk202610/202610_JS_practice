@@ -233,7 +233,12 @@ body {
   padding: var(--spacing-3) var(--spacing-6);
   background: transparent;
   border: 2px solid var(--color-accent);
-  
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  font-weight: bold;
+  letter-spacing: var(--letter-spacing-sm);
+  transition: all var(--transition-base);
+  color: var(--color-accent);
 }
 
 
