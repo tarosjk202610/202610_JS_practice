@@ -228,6 +228,15 @@ body {
   transform: translateY(-3px);
 }
 
+/* カラー選択ボタン */
+.c-color-btn {
+  padding: var(--spacing-3) var(--spacing-6);
+  background: transparent;
+  border: 2px solid var(--color-accent);
+  
+}
+
+
 /* 見出し */
 .c-section-title {
   color: var(--color-accent);
