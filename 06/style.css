@@ -340,6 +340,9 @@ body {
   align-items: center;
   flex-wrap: wrap;
   background-color: var(--color-bg-panel);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border-subtle);
+  padding: var(--spacing-11);
 }
 
 /* ==========================================================================
