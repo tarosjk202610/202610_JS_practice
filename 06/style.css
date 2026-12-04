@@ -427,6 +427,13 @@ body {
   border: 1px solid var(--color-border-subtle);
 }
 
+.p-gallery__slide {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 /* ==========================================================================
    Utility (ユーティリティ: u-)
    ========================================================================== */
