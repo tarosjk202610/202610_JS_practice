@@ -21,3 +21,5 @@ heroTl
     opacity: 0,
     duration: 1.4,
   }, '-=0.6')
+  // キャッチコピー
+  .from('.js-hero-title', {}, '-=0.8')
