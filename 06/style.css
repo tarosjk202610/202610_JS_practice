@@ -512,6 +512,18 @@ body {
     font-size: var(--font-size-sm);
     margin-bottom: var(--spacing-6);
   }
+
+  /* 特長 */
+  .p-features__title {
+    margin-bottom: var(--spacing-8);
+  }
+
+  /* カラーシミュレーター */
+  .p-simulator__title {
+    margin-bottom: var(--spacing-8);
+  }
+
+  
 }
 
 /* ==========================================================================
