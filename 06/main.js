@@ -103,6 +103,7 @@ colorBtns.forEach(function(btn){
     colorBtns.forEach(function(b){
       b.classList.remove('is-active');
     });
+    this.classList.add('is-active');
 
     // data属性の取得
     const colorKey = btn.dataset.color;
