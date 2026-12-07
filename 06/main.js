@@ -94,6 +94,8 @@ const colorData = {
 
 const colorBtns = document.querySelectorAll('.js-color-btn'); //ボタン全て
 const previewImg = document.querySelector('.js-preview-img'); // 画像
+const nameEl = document.querySelector('.js-color-name'); //商品名
+const priceEl = document.querySelector('.js-color-price');
 
 colorBtns.forEach(function(btn){
   btn.addEventListener('click', function(){
