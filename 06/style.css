@@ -568,6 +568,12 @@ body {
     height: 320px;
     border-radius: var(--radius-md);
   }
+
+  .p-gallery__slide-title {
+    font-size: var(--font-size-xl);
+    margin-bottom: var(--spacing-2);
+    letter-spacing: var(--letter-spacing-sm);
+  }
 }
 
 /* ==========================================================================
