@@ -33,3 +33,9 @@ heroTl
     opacity: 0,
     duration: 0.8,
   }, '-=0.6')
+  // ボタンエリア
+  .from('.js-hero-btn-wrap', {
+    scale: 0.8,
+    opacity: 0,
+    duration: 0.6,
+  }, '-=0.4');
