@@ -63,6 +63,7 @@ featureCards.forEach(function(card, index){
     scrollTrigger: {
       trigger: card,
       start: 'top 85%', // cardの上端が画面の上から85%の位置に来たら
+      toggleActions: 'restart none none reverse',
     },
   });
 });
