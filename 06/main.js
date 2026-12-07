@@ -94,5 +94,9 @@ const colorData = {
 const colorBtns = document.querySelectorAll('.js-color-btn');
 
 colorBtns.forEach(function(btn){
-  btn.addEventListener('click', function(){});
+  btn.addEventListener('click', function(){
+    // data属性の取得
+    const colorKey = btn.dataset.color;
+    console.log(colorKey);
+  });
 });
