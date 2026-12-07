@@ -98,5 +98,8 @@ colorBtns.forEach(function(btn){
     // data属性の取得
     const colorKey = btn.dataset.color;
     console.log(colorKey);
+
+    // カラーオブジェクトからデータを取得
+    console.log(colorData[colorKey]);
   });
 });
