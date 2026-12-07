@@ -52,4 +52,4 @@ heroTl
 // ================================
 // 2. 特長セクションのカードアニメーション (ScrollTrigger, forEach, querySelectorAll)
 
-const featureCards = document.querySelectorAll('');
+const featureCards = document.querySelectorAll('.js-feature-card');
