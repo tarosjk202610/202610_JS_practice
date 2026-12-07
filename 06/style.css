@@ -563,6 +563,11 @@ body {
   .p-gallery__title {
     margin-bottom: var(--spacing-8);
   }
+
+  .p-gallery__swiper {
+    height: 320px;
+    border-radius: var(--radius-md);
+  }
 }
 
 /* ==========================================================================
