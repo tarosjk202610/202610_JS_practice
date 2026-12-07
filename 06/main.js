@@ -59,8 +59,10 @@ featureCards.forEach(function(card, index){
     opacity: 0,
     y: 50,
     duration: 0.8,
+    delay: index * 0.15, //出現タイミングをずらす
     scrollTrigger: {
       trigger: card,
+      start: 'top 85%', // cardの上端が画面の上から85%の位置に来たら
     },
   });
 });
