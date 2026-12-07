@@ -523,7 +523,10 @@ body {
     margin-bottom: var(--spacing-8);
   }
 
-  
+  .p-simulator__container {
+    padding: var(--spacing-7) var(--spacing-5);
+    gap: var(--spacing-6);
+  }
 }
 
 /* ==========================================================================
