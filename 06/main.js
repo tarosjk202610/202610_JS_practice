@@ -106,5 +106,7 @@ colorBtns.forEach(function(btn){
     // カラーオブジェクトからデータを取得
     console.log(colorData[colorKey]);
     console.log(colorData[colorKey].name);
+
+    nameEl.textContent = colorData[colorKey].name;
   });
 });
