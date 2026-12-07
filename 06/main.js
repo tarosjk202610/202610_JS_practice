@@ -90,3 +90,5 @@ const colorData = {
     alt: 'ディープネイビーモデル',
   },
 };
+
+const colorBtns = document.querySelectorAll('.js-color-btn');
