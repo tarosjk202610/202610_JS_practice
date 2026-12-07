@@ -108,5 +108,6 @@ colorBtns.forEach(function(btn){
     console.log(colorData[colorKey].name);
 
     nameEl.textContent = colorData[colorKey].name;
+    priceEl.textContent = colorData[colorKey].price;
   });
 });
