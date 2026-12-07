@@ -128,7 +128,14 @@ colorBtns.forEach(function (btn) {
         previewImg.setAttribute('src', data.imgSrc);
         // previewImg.src = data.imgSrc;
         previewImg.setAttribute('alt', data.alt);
-        
+
+        // 元に戻す
+        gsap.to(previewImg, {
+          opacity: 1,
+          scale: 1,
+          duration: 0.4,
+        });
+
       },
     });
   });
