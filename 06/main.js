@@ -72,10 +72,10 @@ featureCards.forEach(function(card, index){
 // 3. カラーシミュレーター(DOM操作、オブジェクト、GSAP)
 const colorData = {
   black: {
-    name: ,
-    price: ,
-    imgSrc: ,
-    alt: ,
+    name: 'ミッドナイトブラック',
+    price: '￥29,800（税込）',
+    imgSrc: 'img/aurora_one_black.webp',
+    alt: 'ミッドナイトブラックモデル',
   },
   silver: {},
   navy: {},
