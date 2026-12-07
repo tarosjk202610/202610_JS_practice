@@ -548,6 +548,11 @@ body {
     font-size: var(--font-size-md);
     margin-bottom: var(--spacing-5);
   }
+
+  .p-simulator__buttons {
+    justify-content: center;
+    gap: var(--spacing-2);
+  }
 }
 
 /* ==========================================================================
