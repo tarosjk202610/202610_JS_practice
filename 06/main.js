@@ -106,8 +106,9 @@ colorBtns.forEach(function(btn){
     // カラーオブジェクトからデータを取得
     console.log(colorData[colorKey]);
     console.log(colorData[colorKey].name);
+    const data = colorData[colorKey];
 
-    nameEl.textContent = colorData[colorKey].name;
-    priceEl.textContent = colorData[colorKey].price;
+    nameEl.textContent = data.name;
+    priceEl.textContent = data.price;
   });
 });
