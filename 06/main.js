@@ -119,5 +119,12 @@ colorBtns.forEach(function(btn){
     previewImg.setAttribute('src', data.imgSrc);
     // previewImg.src = data.imgSrc;
     previewImg.setAttribute('alt', data.alt);
+
+    // アニメーション
+    gsap.to(previewImg, {
+      opacity: 0,
+      scale: 0.85,
+      duration: 0.2,
+    });
   });
 });
