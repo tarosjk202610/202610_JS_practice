@@ -2,7 +2,7 @@
 gsap.registerPlugin(ScrollTrigger);
 
 // ローディングサンプル
-window.addEventListener('load', function() {
+window.addEventListener('load', function () {
   console.log('ローディングが終わりました');
 });
 
@@ -18,7 +18,7 @@ const heroTl = gsap.timeline({
 
 heroTl
   // ヘッダー
-  .from('.js-header',{
+  .from('.js-header', {
     opacity: 0,
     y: -60, //translateY()相当
     duration: 0.8,
@@ -54,7 +54,7 @@ heroTl
 
 const featureCards = document.querySelectorAll('.js-feature-card');
 
-featureCards.forEach(function(card, index){
+featureCards.forEach(function (card, index) {
   gsap.from(card, {
     opacity: 0,
     y: 50,
@@ -97,10 +97,10 @@ const previewImg = document.querySelector('.js-preview-img'); // 画像
 const nameEl = document.querySelector('.js-color-name'); //商品名
 const priceEl = document.querySelector('.js-color-price'); //価格
 
-colorBtns.forEach(function(btn){
-  btn.addEventListener('click', function(){
+colorBtns.forEach(function (btn) {
+  btn.addEventListener('click', function () {
     // アクティブボタンの切り替え
-    colorBtns.forEach(function(b){
+    colorBtns.forEach(function (b) {
       b.classList.remove('is-active');
     });
     this.classList.add('is-active');
@@ -114,19 +114,21 @@ colorBtns.forEach(function(btn){
     console.log(colorData[colorKey].name);
     const data = colorData[colorKey];
 
-    nameEl.textContent = data.name;
-    priceEl.textContent = data.price;
-    previewImg.setAttribute('src', data.imgSrc);
-    // previewImg.src = data.imgSrc;
-    previewImg.setAttribute('alt', data.alt);
+
 
     // アニメーション
     gsap.to(previewImg, {
       opacity: 0,
       scale: 0.85,
       duration: 0.4,
-      onComplete: function(){
+      onComplete: function () {
         console.log('アニメーションが終わりました');
+        nameEl.textContent = data.name;
+        priceEl.textContent = data.price;
+        previewImg.setAttribute('src', data.imgSrc);
+        // previewImg.src = data.imgSrc;
+        previewImg.setAttribute('alt', data.alt);
+        
       },
     });
   });
