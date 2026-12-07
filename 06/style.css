@@ -529,8 +529,13 @@ body {
   }
 
   .p-simulator__img-frame {
+    /* --size: 220px; var(--size)を変更するだけ*/
     width: 220px;
     height: 220px;
+  }
+
+  .p-simulator__controls {
+    
   }
 }
 
