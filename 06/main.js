@@ -111,5 +111,6 @@ colorBtns.forEach(function(btn){
     nameEl.textContent = data.name;
     priceEl.textContent = data.price;
     previewImg.setAttribute('src', data.imgSrc);
+    // previewImg.src = data.imgSrc;
   });
 });
