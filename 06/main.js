@@ -59,5 +59,8 @@ featureCards.forEach(function(card, index){
     opacity: 0,
     y: 50,
     duration: 0.8,
+    scrollTrigger: {
+      trigger: card,
+    },
   });
 });
