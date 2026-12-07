@@ -92,3 +92,5 @@ const colorData = {
 };
 
 const colorBtns = document.querySelectorAll('.js-color-btn');
+
+colorBtns.forEach(function(btn){});
