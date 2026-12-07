@@ -91,7 +91,9 @@ const colorData = {
   },
 };
 
-const colorBtns = document.querySelectorAll('.js-color-btn');
+
+const colorBtns = document.querySelectorAll('.js-color-btn'); //ボタン全て
+const previewImg = document.querySelector('.js-preview-img'); // 画像
 
 colorBtns.forEach(function(btn){
   btn.addEventListener('click', function(){
