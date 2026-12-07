@@ -574,6 +574,11 @@ body {
     margin-bottom: var(--spacing-2);
     letter-spacing: var(--letter-spacing-sm);
   }
+
+  .p-gallery__desc {
+    font-size: var(--font-size-sm);
+    line-height: 1.5;
+  }
 }
 
 /* ==========================================================================
