@@ -1,3 +1,7 @@
+// GSAP scrollTriggerプラグイン導入
+gsap.registerPlugin(ScrollTrigger);
+
+// ローディングサンプル
 window.addEventListener('load', function() {
   console.log('ローディングが終わりました');
 });
