@@ -1,3 +1,7 @@
+window.addEventListener('load', function() {
+  console.log('ローディングが終わりました');
+});
+
 // ================================
 // 1. ヒーローセクション＋ヘッダー (GSAP Timelineを利用)
 
@@ -39,3 +43,4 @@ heroTl
     opacity: 0,
     duration: 0.6,
   }, '-=0.4');
+
