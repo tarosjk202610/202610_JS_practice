@@ -15,3 +15,5 @@ heroTl
     y: -60, //translateY()相当
     duration: 0.8,
   })
+  // ヒーロー（メインビジュアル）
+  .from('.js-hero-bg-img', {})
