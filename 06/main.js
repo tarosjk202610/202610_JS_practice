@@ -22,4 +22,14 @@ heroTl
     duration: 1.4,
   }, '-=0.6')
   // キャッチコピー
-  .from('.js-hero-title', {}, '-=0.8')
+  .from('.js-hero-title', {
+    y: 40,
+    opacity: 0,
+    duration: 1,
+  }, '-=0.8')
+  // サブコピー
+  .from('.js-hero-sub', {
+    y: 30,
+    opacity: 0,
+    duration: 0.8,
+  }, '-=0.6')
