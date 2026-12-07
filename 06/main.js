@@ -124,7 +124,7 @@ colorBtns.forEach(function(btn){
     gsap.to(previewImg, {
       opacity: 0,
       scale: 0.85,
-      duration: 0.2,
+      duration: 0.4,
     });
   });
 });
