@@ -16,4 +16,8 @@ heroTl
     duration: 0.8,
   })
   // ヒーロー（メインビジュアル）
-  .from('.js-hero-bg-img', {})
+  .from('.js-hero-bg-img', {
+    scale: 1.15,
+    opacity: 0,
+    duration: 1.4,
+  }, '-=0.6')
