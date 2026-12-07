@@ -71,7 +71,12 @@ featureCards.forEach(function(card, index){
 // ================================
 // 3. カラーシミュレーター(DOM操作、オブジェクト、GSAP)
 const colorData = {
-  black: {},
+  black: {
+    name: ,
+    price: ,
+    imgSrc: ,
+    alt: ,
+  },
   silver: {},
   navy: {},
 };
