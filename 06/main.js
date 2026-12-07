@@ -77,6 +77,16 @@ const colorData = {
     imgSrc: 'img/aurora_one_black.webp',
     alt: 'ミッドナイトブラックモデル',
   },
-  silver: {},
-  navy: {},
+  silver: {
+    name: 'スターライトシルバー',
+    price: '￥29,800（税込）',
+    imgSrc: 'img/aurora_one_silver.webp',
+    alt: 'スターライトシルバーモデル',
+  },
+  navy: {
+    name: 'ミッドナイトブラック',
+    price: '￥29,800（税込）',
+    imgSrc: 'img/aurora_one_black.webp',
+    alt: 'ミッドナイトブラックモデル',
+  },
 };
