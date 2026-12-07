@@ -535,7 +535,18 @@ body {
   }
 
   .p-simulator__controls {
-    
+    min-width: auto; /* 100%でも可 */
+    text-align: center;
+  }
+
+  .p-simulator__name {
+    font-size: var(--font-size-xl);
+    margin-bottom: var(--spacing-1);
+  }
+
+  .p-simulator__price {
+    font-size: var(--font-size-md);
+    margin-bottom: var(--spacing-5);
   }
 }
 
