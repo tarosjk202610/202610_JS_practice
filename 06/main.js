@@ -54,4 +54,4 @@ heroTl
 
 const featureCards = document.querySelectorAll('.js-feature-card');
 
-featureCards.forEach(function(){});
+featureCards.forEach(function(card, index){});
