@@ -2,7 +2,16 @@
 // 1. ヒーローセクション＋ヘッダー (GSAP Timelineを利用)
 
 const heroTl = gsap.timeline({
+  // デフォルト設定（全ての要素に共通）
   defaults: {
     ease: 'power3.out',
   },
 });
+
+heroTl
+  // ヘッダー
+  .from('.js-header',{
+    opacity: 0,
+    y: -60, //translateY()相当
+    duration: 0.8,
+  })
