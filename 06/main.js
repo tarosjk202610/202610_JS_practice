@@ -48,3 +48,8 @@ heroTl
     duration: 0.6,
   }, '-=0.4');
 
+
+// ================================
+// 2. 特長セクションのカードアニメーション (ScrollTrigger, forEach, querySelectorAll)
+
+const featureCards = document.querySelectorAll('');
