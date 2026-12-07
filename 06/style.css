@@ -527,6 +527,11 @@ body {
     padding: var(--spacing-7) var(--spacing-5);
     gap: var(--spacing-6);
   }
+
+  .p-simulator__img-frame {
+    width: 220px;
+    height: 220px;
+  }
 }
 
 /* ==========================================================================
