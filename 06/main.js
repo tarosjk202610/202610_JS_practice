@@ -100,8 +100,8 @@ const priceEl = document.querySelector('.js-color-price'); //価格
 colorBtns.forEach(function (btn) {
   btn.addEventListener('click', function () {
     // アクティブボタンを押した場合は切り替えない
+    if(this.classList.contains('is-active')) return;
 
-    
     // アクティブボタンの切り替え
     colorBtns.forEach(function (b) {
       b.classList.remove('is-active');
