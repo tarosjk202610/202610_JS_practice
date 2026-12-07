@@ -54,4 +54,6 @@ heroTl
 
 const featureCards = document.querySelectorAll('.js-feature-card');
 
-featureCards.forEach(function(card, index){});
+featureCards.forEach(function(card, index){
+  gsap.from();
+});
