@@ -125,6 +125,7 @@ colorBtns.forEach(function(btn){
       opacity: 0,
       scale: 0.85,
       duration: 0.4,
+      onComplete: function(){},
     });
   });
 });
