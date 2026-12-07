@@ -99,6 +99,11 @@ const priceEl = document.querySelector('.js-color-price'); //価格
 
 colorBtns.forEach(function(btn){
   btn.addEventListener('click', function(){
+    // アクティブボタンの切り替え
+    colorBtns.forEach(function(b){
+      b.classList.remove('is-active');
+    });
+
     // data属性の取得
     const colorKey = btn.dataset.color;
     console.log(colorKey);
