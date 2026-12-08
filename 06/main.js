@@ -188,6 +188,7 @@ new Swiper('.js-gallery-swiper', {
       // アクティブスライドの取得
       const activeSlide = this.slides[this.activeIndex];
       const title = activeSlide.querySelector('.js-gallery-title');
+      const desc = activeSlide.querySelector('.js-gallery-desc');
     },
   },
 });
