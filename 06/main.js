@@ -174,6 +174,13 @@ new Swiper('.js-gallery-swiper', {
       // アクティブスライドの取得
       const activeSlide = this.slides[this.activeIndex];
       const img = activeSlide.querySelector('.js-slide-img'); //画像
+
+      // アニメーション
+      gsap.from(img, {
+        scale: 1.15,
+        duration: 1.2,
+        ease: 'power2.out',
+      });
     },
     // スライド切り替え後の処理
     slideChangeTransitionEnd: function(){
