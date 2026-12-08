@@ -168,5 +168,7 @@ new Swiper('.js-gallery-swiper', {
   on: {
     // スライド切り替え前の処理
     slideChangeTransitionStart: function(){},
+    // スライド切り替え後の処理
+    slideChangeTransitionEnd: function(){},
   },
 });
