@@ -207,7 +207,12 @@ new Swiper('.js-gallery-swiper', {
           duration: 0.8,
           ease: 'power2.out',
         })
-        .from(desc, {});
+        .to(desc, {
+          opacity: 1,
+          y: 0,
+          duration: 0.8, 
+          ease: 'power2.out',
+        }, '-=0.2');
     },
   },
 });
