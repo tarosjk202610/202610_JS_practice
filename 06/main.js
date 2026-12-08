@@ -177,8 +177,8 @@ new Swiper('.js-gallery-swiper', {
 
       // アニメーション
       gsap.from(img, {
-        scale: 1.15,
-        duration: 1.2,
+        scale: 1.4,
+        duration: 1.1,
         ease: 'power2.out',
       });
     },
