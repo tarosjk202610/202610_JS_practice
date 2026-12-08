@@ -192,7 +192,14 @@ new Swiper('.js-gallery-swiper', {
 
       const tl = gsap.timeline();
 
-      tl.from().from();
+      tl
+        .from(title, {
+          opacity: 0,
+          y: 35,
+          duration: 0.8,
+          ease: 'power2.out',
+        })
+        .from(desc, {});
     },
   },
 });
