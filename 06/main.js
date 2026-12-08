@@ -155,4 +155,7 @@ new Swiper('.js-gallery-swiper', {
     delay: 4500,
     disableOnInteraction: false,
   },
+  pagination: {
+    el: '.swiper-pagination',
+  },
 });
