@@ -604,3 +604,7 @@ body {
 .swiper-pagination-bullet-active {
   --swiper-pagination-color: var(--color-accent);
 }
+
+.swiper-pagination-bullet {
+  --swiper-pagination-bullet-size: 16px;
+}
