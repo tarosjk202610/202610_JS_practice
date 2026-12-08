@@ -173,6 +173,7 @@ new Swiper('.js-gallery-swiper', {
       console.log(this.slides[this.activeIndex]);
       // アクティブスライドの取得
       const activeSlide = this.slides[this.activeIndex];
+      const img = activeSlide.querySelector('.js-slide-img'); //画像
     },
     // スライド切り替え後の処理
     slideChangeTransitionEnd: function(){
