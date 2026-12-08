@@ -159,4 +159,8 @@ new Swiper('.js-gallery-swiper', {
     el: '.swiper-pagination',
     clickable: true,
   },
+  navigation: {
+    prevEl: '.swiper-button-prev',
+    nextEl: '.swiper-button-next',
+  },
 });
