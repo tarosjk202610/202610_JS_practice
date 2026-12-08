@@ -157,5 +157,6 @@ new Swiper('.js-gallery-swiper', {
   },
   pagination: {
     el: '.swiper-pagination',
+    clickable: true,
   },
 });
