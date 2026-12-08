@@ -167,8 +167,12 @@ new Swiper('.js-gallery-swiper', {
   // イベント処理
   on: {
     // スライド切り替え前の処理
-    slideChangeTransitionStart: function(){},
+    slideChangeTransitionStart: function(){
+      // 背景画像のアニメーション
+    },
     // スライド切り替え後の処理
-    slideChangeTransitionEnd: function(){},
+    slideChangeTransitionEnd: function(){
+      // テキスト（タイトル、説明文）のアニメーション
+    },
   },
 });
