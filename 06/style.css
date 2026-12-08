@@ -601,3 +601,6 @@ body {
 .swiper-button-prev {
   --swiper-navigation-color: var(--color-accent);
 }
+.swiper-pagination-bullet-active {
+  --swiper-pagination-color: var(--color-accent);
+}
