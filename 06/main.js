@@ -185,7 +185,10 @@ new Swiper('.js-gallery-swiper', {
       });
 
       // タイトルと説明文を隠しておく
-      gsap.set([], {});
+      gsap.set([title, desc], {
+        opacity: 0,
+        y: 35,
+      });
     },
     // スライド切り替え後の処理
     slideChangeTransitionEnd: function(){
