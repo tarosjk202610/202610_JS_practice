@@ -185,6 +185,8 @@ new Swiper('.js-gallery-swiper', {
     // スライド切り替え後の処理
     slideChangeTransitionEnd: function(){
       // テキスト（タイトル、説明文）のアニメーション
+      // アクティブスライドの取得
+      const activeSlide = this.slides[this.activeIndex];
     },
   },
 });
