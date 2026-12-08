@@ -201,9 +201,9 @@ new Swiper('.js-gallery-swiper', {
       const tl = gsap.timeline();
 
       tl
-        .from(title, {
-          opacity: 0,
-          y: 35,
+        .to(title, {
+          opacity: 1,
+          y: 0,
           duration: 0.8,
           ease: 'power2.out',
         })
