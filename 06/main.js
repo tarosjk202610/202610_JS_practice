@@ -147,4 +147,6 @@ colorBtns.forEach(function (btn) {
 
 // ================================
 // 4. ギャラリー (Swiper, GSAP)
-new Swiper('.js-gallery-swiper');
+new Swiper('.js-gallery-swiper', {
+  // ループ, スピード800ミリ秒, 自動再生(4.5秒間隔, 手動操作後に自動スライドを止めない), ページネーション, 前後のボタン
+});
