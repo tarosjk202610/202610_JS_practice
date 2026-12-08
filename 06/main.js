@@ -171,6 +171,8 @@ new Swiper('.js-gallery-swiper', {
       // 背景画像のアニメーション
       console.log(this);
       console.log(this.slides[this.activeIndex]);
+      // アクティブスライドの取得
+      const activeSlide = this.slides[this.activeIndex];
     },
     // スライド切り替え後の処理
     slideChangeTransitionEnd: function(){
