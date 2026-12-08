@@ -143,3 +143,8 @@ colorBtns.forEach(function (btn) {
     });
   });
 });
+
+
+// ================================
+// 4. ギャラリー (Swiper, GSAP)
+new Swiper('.js-gallery-swiper');
