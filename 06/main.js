@@ -151,10 +151,10 @@ new Swiper('.js-gallery-swiper', {
   // ループ, スピード800ミリ秒, 自動再生(4.5秒間隔, 手動操作後に自動スライドを止めない), ページネーション, 前後のボタン
   loop: true,
   speed: 800,
-  autoplay: {
-    delay: 4500,
-    disableOnInteraction: false,
-  },
+  // autoplay: {
+  //   delay: 4500,
+  //   disableOnInteraction: false,
+  // },
   pagination: {
     el: '.swiper-pagination',
     clickable: true,
