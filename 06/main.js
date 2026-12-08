@@ -163,4 +163,10 @@ new Swiper('.js-gallery-swiper', {
     prevEl: '.swiper-button-prev',
     nextEl: '.swiper-button-next',
   },
+
+  // イベント処理
+  on: {
+    // スライド切り替え前の処理
+    slideChangeTransitionStart: function(){},
+  },
 });
