@@ -170,6 +170,7 @@ new Swiper('.js-gallery-swiper', {
     slideChangeTransitionStart: function(){
       // 背景画像のアニメーション
       console.log(this);
+      console.log(this.slides[this.activeIndex]);
     },
     // スライド切り替え後の処理
     slideChangeTransitionEnd: function(){
