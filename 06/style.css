@@ -597,3 +597,7 @@ body {
 /* ==========================================================================
    External Library Override（外部ライブラリ上書き）
    ========================================================================== */
+.swiper-button-next,
+.swiper-button-prev {
+  --swiper-navigation-color: var(--color-accent);
+}
