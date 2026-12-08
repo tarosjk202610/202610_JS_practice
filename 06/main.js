@@ -174,6 +174,8 @@ new Swiper('.js-gallery-swiper', {
       // アクティブスライドの取得
       const activeSlide = this.slides[this.activeIndex];
       const img = activeSlide.querySelector('.js-slide-img'); //画像
+      const title = activeSlide.querySelector('.js-slide-title');
+      const desc = activeSlide.querySelector('.js-slide-desc');
 
       // アニメーション
       gsap.from(img, {
@@ -181,6 +183,9 @@ new Swiper('.js-gallery-swiper', {
         duration: 1.1,
         ease: 'power2.out',
       });
+
+      // タイトルと説明文を隠しておく
+      gsap.set([], {});
     },
     // スライド切り替え後の処理
     slideChangeTransitionEnd: function(){
